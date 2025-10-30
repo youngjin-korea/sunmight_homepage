@@ -1,0 +1,49 @@
+<!-- templates/fragments/header.html -->
+<th:block th:fragment="headerFragment" xmlns:th="http://www.thymeleaf.org">
+    <header class="fixed-top px-5 navbar navbar-expand-lg navbar-light bg-white">
+        <div class="container-fluid py-2">
+            <a class="navbar-brand d-flex align-items-center" th:href="@{/}">
+                <img th:src="@{/images/common/sunmight_logo.png}" alt="Sunmight" width="140" class="me-2">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+                <ul class="navbar-nav gap-2 mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="companyDropdown" role="button"
+                           data-bs-toggle="dropdown">회사소개</a>
+                        <ul class="dropdown-menu" aria-labelledby="companyDropdown">
+                            <li><a class="dropdown-item" th:href="@{/ko/company/overview}">회사 개요</a></li>
+                            <li><a class="dropdown-item" th:href="@{/ko/company/vision}">비전</a></li>
+                            <li><a class="dropdown-item" th:href="@{/ko/company/history}">연혁</a></li>
+                            <li><a class="dropdown-item" th:href="@{/ko/company/ci}">CI 소개</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="productDropdown" role="button"
+                           data-bs-toggle="dropdown">제품소개</a>
+                        <ul class="dropdown-menu" aria-labelledby="productDropdown">
+                            <li><a class="dropdown-item" th:href="@{/ko/product/all-product}">전체 제품</a></li>
+                            <li><a class="dropdown-item" th:href="@{/ko/product/automotive-list}">자동차용</a></li>
+                            <li><a class="dropdown-item" th:href="@{/ko/product/metal-list}">금속용</a></li>
+                            <li><a class="dropdown-item" th:href="@{/ko/product/wood-list}">목재용</a></li>
+                            <li><a class="dropdown-item" th:href="@{/ko/product/non-ferrous-list}">비철금속 및 기타용</a></li>
+                            <li><a class="dropdown-item" th:href="@{/ko/product/specialty-list}">특수용</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="langDropdown" role="button"
+                           data-bs-toggle="dropdown">언어</a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+                            <li><a class="dropdown-item" th:href="@{/ko/main}">한국어</a></li>
+                            <li><a class="dropdown-item" th:href="@{/en/main}">English</a></li>
+                            <li><a class="dropdown-item" th:href="@{/zh/main}">中文</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+</th:block>
