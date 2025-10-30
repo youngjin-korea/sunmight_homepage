@@ -25,6 +25,9 @@ bin/
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+# resources 폴더 안의 모든 properties 파일 제외
+src/main/resources/*.properties
+src/main/resources/**/*.properties
 
 ### NetBeans ###
 /nbproject/private/
